@@ -27,5 +27,3 @@ The application is built using the **MVVM architecture** to maintain clean, scal
 - View total budget
 - View remaining budget
 - Categorized expense overview
-
-## Project Structure
